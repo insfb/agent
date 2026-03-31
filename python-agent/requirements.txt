@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+langchain
+langchain-community
+pymilvus
+requests
+python-dotenv
+openai
+httpx
